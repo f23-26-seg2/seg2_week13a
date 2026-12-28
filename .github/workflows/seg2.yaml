@@ -1,17 +1,11 @@
 name: seg3_first_workflow
 
 on:
+  workflow_dispatch:
 
-  workflow_fispatch:
-
-jobs: 
-
+jobs:
   job01:
-
     runs-on: ubuntu-latest
-
     steps:
-
       - name: step01
-
-      run: echo “Welcome to the First ever workflow
+        run: echo "Welcome to the First ever workflow"
