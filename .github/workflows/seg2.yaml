@@ -1,6 +1,6 @@
 name: seg3_first_workflow
 
-On:
+on:
 
   workflow_fispatch:
 
@@ -8,9 +8,9 @@ jobs:
 
   job01:
 
-    runs-on: ununtu-latest
+    runs-on: ubuntu-latest
 
-    steps; 
+    steps:
 
       - name: step01
 
